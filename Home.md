@@ -1,8 +1,10 @@
 # Samuel Baker
 ## Student ID: 22135877
 ## Course: BSc (Hons) Computing and Web Development
-## CO452 Lesson: Fri 15:00 Derek
+## CO452 Lesson: Fri (15:00 Derek)
 1. [App21-01-Enrollments]()
 2. [App21-02-Grades]()
 3. [App21-03-Products]()
-4. [App21-04-
+4. [App21-04-Stock]()
+5. [App21-05-Songs]()
+6. [App21-06-Zuul]()
