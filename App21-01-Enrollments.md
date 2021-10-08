@@ -59,12 +59,10 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 6. Print out the details of the course's module
 
 ### Student Testing
-
-*To be replaced by students own screen shot including the students own details*   
+ 
 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app211-enrollments/tests/Tests01.PNG)    
-
-*To be replaced by links to the students own text files*        
+        
 
 [Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app211-enrollments/tests/Tests01.txt)
 [Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
