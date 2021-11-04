@@ -78,6 +78,12 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
+## Data Validation Testing
+
+1. Test that a mark of less than 40 results in a Fail grade and no overall course grade.
+2. Test what happens if a mark is set over 100 and less than zero.
+3. Test what happens if a 5th module is added.
+
 <em>To be added by the student</em>
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app212-grades/tests/Tests01.txt)     
