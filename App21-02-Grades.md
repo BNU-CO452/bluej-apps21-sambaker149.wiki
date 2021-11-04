@@ -99,5 +99,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. There is not yet a user interface in this application so only accessible within BlueJ
 2. Maximum number of modules limited to four
 3. No connection between Module and Grade
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+4. Multiple objects created or code has to be updated to store student grades
+5. No way of assigning grades to all students enrolled on a course
