@@ -42,7 +42,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
 
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app212-grades/tests/class%20diagram.PNG)
 
@@ -87,11 +86,9 @@ The text file should be stored in the repository, and a link to that file added 
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
-
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app212-grades/tests/Tests01.txt)     
 [Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app212-grades/tests/Tests02.txt)
-[Link to the Terminal Window Data Validation Tests](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app212-grades/tests/Tests03.txt)
+ [Link to the Terminal Window Data Validation Tests](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app212-grades/tests/Tests03.txt)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
