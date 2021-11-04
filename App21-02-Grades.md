@@ -89,8 +89,8 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-1. There is not yet a user interface in this application.
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
+1. There is not yet a user interface in this application so only accessible within BlueJ
+2. Maximum number of modules limited to four
+3. No connection between Module and Grade
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation
