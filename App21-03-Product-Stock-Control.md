@@ -72,10 +72,8 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. No user interface so can only be accessed through BlueJ
+2. Products sold and bought at random quantities, no user choice
+3. The application can only print 10 items in stockDemo
+4. No limits on how much stock is able to be stored
+5. Items added to stockList do not display in stockDemo
