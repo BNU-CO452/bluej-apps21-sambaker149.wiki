@@ -48,7 +48,7 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-![Product Tests](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app213-products/tests/Tests01.PNG)
+![Product Stage 1 Tests](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app213-products/tests/Tests01.PNG)
 
 
 ### Stage 2: Testing StockDemo
@@ -63,11 +63,11 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
+![Product Stage 2 Tests](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app213-products/tests/Tests02.PNG)
 
-[Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app213-products/tests/Tests01.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+
+[Stage 1 Testing](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app213-products/tests/Tests01.txt)     
+[Stage 2 Testing](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app213-products/tests/Tests02.txt)     
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
