@@ -81,12 +81,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 Products printed | |
+| 02 | Quit App | "quit" | Application ends | Application ends | |
+| 03 | Add Product | "add", new ID and name | Product added | Product added | |
+| 04 | Add Product | "add", existing ID | Error Message | Product added | Duplicate product added - No validation in place |
+| 05 | Remove Product | "remove", existing ID | Product Removed | Product Removed | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error Message | "Exception occurred." |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
