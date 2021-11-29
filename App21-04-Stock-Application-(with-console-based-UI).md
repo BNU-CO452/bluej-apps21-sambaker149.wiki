@@ -87,9 +87,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Error Message | "Exception occurred." |
 | 07 | Buy Product | "buy", id = 101, amount = 75 | Stock increased by 75 | Stock increased by 75 | |
 | 08 | Sell Product | "sell", id = 107, amount = 25 | Stock decreased by 25 | Stock decreased by 25 | |
-| 09 | Search Products | "search", name = "xxx" | Products matching "Apple" printed | Products matching "Apple" printed | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products printed | List of low stock products printed | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked printed | List of products re-stocked printed | |
+| 09 | Search Products | "search", name = "Apple" | Products matching "Apple" printed | Products matching "Apple" printed | |
+| 10 | Low stock Products | "low stock", quantity = 25 | List of low stock products printed | List of low stock products printed | |
+| 11 | Re-stock Products | "re-stock", quantity = 75 | List of products re-stocked printed | List of products re-stocked printed | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
