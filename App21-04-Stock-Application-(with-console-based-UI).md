@@ -70,9 +70,7 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-*The student must replace this UML diagram with their own class diagram!*
-
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/IJ-app214-stock/UML%20Class%20Diagram.PNG)   
 ## Testing
 
 ### Black Box Testing (10 marks)
