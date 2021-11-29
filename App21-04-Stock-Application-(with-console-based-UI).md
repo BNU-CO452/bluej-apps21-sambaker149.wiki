@@ -91,8 +91,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 10 | Low stock Products | "low stock", quantity = 25 | List of low stock products printed | List of low stock products printed | |
 | 11 | Re-stock Products | "re-stock", quantity = 75 | List of products re-stocked printed | List of products re-stocked printed | |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
 [Tests 1 to 6](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app214-stock/tests/tests1to6.txt)   
 [Tests 7 to 11](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app214-stock/tests/tests7to11.txt)   
 
