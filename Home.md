@@ -7,4 +7,4 @@
 3. [App21-03-Products](https://github.com/BNU-CO452/bluej-apps21-sambaker149/wiki/App21-03-Product-Stock-Control)
 4. [App21-04-Stock](https://github.com/BNU-CO452/bluej-apps21-sambaker149/wiki/App21-04-Stock-Application-(with-console-based-UI))
 5. [App21-05-Songs](https://github.com/BNU-CO452/bluej-apps21-sambaker149/wiki/App21-05-Songs-Time-Constrained)
-6. [App21-06-Zuul]()
+6. [App21-06-Zuul](https://github.com/BNU-CO452/bluej-apps21-sambaker149/wiki/App21-06-Zuul-Game---Console-Application)
