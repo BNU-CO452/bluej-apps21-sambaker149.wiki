@@ -13,8 +13,6 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
-
 ## Requirements
 ### "Running" a Java Program 
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
@@ -31,7 +29,6 @@ public class Program
     }
 }
 ~~~
-![Program Heading](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/menu.jpg) 
   
 Most methods accessed by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 
@@ -61,7 +58,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/IJ-app214-stock/Use%20Case%20Diagram.PNG)
 
 ### UML: Class Diagram (10 marks)
 
