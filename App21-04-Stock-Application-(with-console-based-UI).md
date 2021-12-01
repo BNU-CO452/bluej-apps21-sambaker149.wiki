@@ -83,7 +83,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Buy Product | "buy", id = 101, amount = 75 | Stock increased by 75 | Stock increased by 75 | |
 | 08 | Sell Product | "sell", id = 107, amount = 25 | Stock decreased by 25 | Stock decreased by 25 | |
 | 09 | Search Products | "search", name = "Apple" | Products matching "Apple" printed | Products matching "Apple" printed | |
-| 10 | Low stock Products | "low stock", quantity = 25 | List of low stock products printed | List of low stock products printed | |
+| 10 | Low stock Products | "low stock", quantity = 75 | List of low stock products printed | List of low stock products printed | |
 | 11 | Re-stock Products | "re-stock", quantity = 75 | List of products re-stocked printed | List of products re-stocked printed | |
 
 [Tests 1 to 6](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app214-stock/tests/tests1to6.txt)   
