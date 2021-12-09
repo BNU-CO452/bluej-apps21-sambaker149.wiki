@@ -2,7 +2,9 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+*The student should write a description of their specific game, including how the game can be won or lost*  
+
+This game is based on the scenario of obtaining the parts and hardware required to build a functioning PC setup. The map for the game is based on a disjointed technology store, with all the items that the player will have to collect being scattered around various locations. The objective of this game is for the player to explore the various locations within the store to be able to locate and collect the required items. The player will have to find these items with no clues given as to where each item is located, giving the game a more challenging and time consuming aspect of having to explore every part of the map in order to succeed at winning the game. In order to win the game, all the items have to be collected by the player and it is impossible to win the game if one or more item is left uncollected by the user, just like if a PC was missing a key piece of hardware, it wouldn't be able to run. This gives the game a realistic aspect as well as the fun of playing it.
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
