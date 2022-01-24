@@ -60,12 +60,12 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 07 | Pick Up Nonexistent Item | "take usb-stick" | Take what? Message | Error Message displayed | usb-stick Item does not exist |    
 | 08 | Pick up Item in wrong location | "take hdmi-cable" in Aisle 1 | Take what? Message | Error Message displayed | hdmi-cable Item located elsewhere in the Map |    
 | 09 | East from Accessories Section | "go east" from Accessories Section | Enter Staff Area | Entered Staff Area from Accessories Section | |
-| 10 | Leave Staff Area | "go south" from Staff Area | No exits in this direction Message | Error Message displayed | No exits assigned to Staff Area |    
+| 10 | Leave Staff Area | "go south" from Staff Area | No exit Message | Error Message displayed | No exits assigned to Staff Area |    
 | 11 | Take Item again | "take keyboard" after being picked up | Take what? Message | Error Message displayed | Item already picked up |    
 | 12 | Finish when Complete | "finish" | Prints Game Won message | Game Won Message printed | | 
-| 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 14 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |     
+| 13 | East from Aisle 6 | "go east" from Aisle 6 | Enter Aisle 7 | Entered Aisle 7 from Aisle 6 | |    
+| 14 | Wrong Direction | "go south" from Aisle 1 | No exit message | Error Message displayed | No exit assigned to south of Aisle 1 |    
+| 15 | Wrong Direction | "go outside" from valley | Go where? message | Error Message displayed | No exit named outside exists |     
 | 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 17 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
