@@ -57,10 +57,10 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 04 | Enter Staff Area | "go north" from Aisle 6 | Enter Staff Area  & Game Ends | Entered Staff Area but Game not fully ended | Still displays an exits list, albeit blank |    
 | 05 | Incomplete Finish | "finish" with insufficient Items/Low Score | Game Over Message | Game Over message displayed | |    
 | 06 | View Score | "score" | Prints the Player's score and Item Percentage | The Player's Score and Item Percentage is printed | |
-| 07 | Pick Up Nonexistent Item | "take usb-stick" | Take what? Message | Error Message displayed | |    
+| 07 | Pick Up Nonexistent Item | "take usb-stick" | Take what? Message | Error Message displayed | usb-stick Item does not exist |    
 | 08 | Pick up Item in wrong location | "take hdmi-cable" in Aisle 1 | Take what? Message | Error Message displayed | hdmi-cable Item located elsewhere in the Map |    
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
-| 10 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 09 | East from Accessories Section | "go east" from Accessories Section | Enter Staff Area | Entered Staff Area from Accessories Section | |
+| 10 | Leave Staff Area | "go south" from Staff Area | No exits in this direction Message | Error Message displayed | |    
 | 11 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | | 
 | 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
