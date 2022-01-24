@@ -62,7 +62,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 09 | East from Accessories Section | "go east" from Accessories Section | Enter Staff Area | Entered Staff Area from Accessories Section | |
 | 10 | Leave Staff Area | "go south" from Staff Area | No exits in this direction Message | Error Message displayed | No exits assigned to Staff Area |    
 | 11 | Take Item again | "take keyboard" after being picked up | Take what? Message | Error Message displayed | Item already picked up |    
-| 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | | 
+| 12 | Finish when Complete | "finish" | Prints Game Won message | Game Won Message printed | | 
 | 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 14 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |     
