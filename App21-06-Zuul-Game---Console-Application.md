@@ -61,7 +61,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 08 | Pick up Item in wrong location | "take hdmi-cable" in Aisle 1 | Take what? Message | Error Message displayed | hdmi-cable Item located elsewhere in the Map |    
 | 09 | East from Accessories Section | "go east" from Accessories Section | Enter Staff Area | Entered Staff Area from Accessories Section | |
 | 10 | Leave Staff Area | "go south" from Staff Area | No exits in this direction Message | Error Message displayed | No exits assigned to Staff Area |    
-| 11 | Take Item again | "take keyboard" after being picked up | Take what? Message | Error Message displayed | |    
+| 11 | Take Item again | "take keyboard" after being picked up | Take what? Message | Error Message displayed | Item already picked up |    
 | 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | | 
 | 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 14 | West from Valley | "Go West" from valley | No exit message |  | |    
