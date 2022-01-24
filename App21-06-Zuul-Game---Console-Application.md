@@ -51,9 +51,9 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from Outside | "go north" from Outside | Enter Store Entrance |  | |    
-| 02 | East from Store Entrance | "go east" from Store Entrance | Enter Miscellaneous Section |  | |    
-| 03 | Wrong Direction | "go south" from Miscellaneous Section | Go where? message |  | |    
+| 01 | North from Outside | "go north" from Outside | Enter Store Entrance | Entered Store Entrance from Outside | |    
+| 02 | East from Store Entrance | "go east" from Store Entrance | Enter Miscellaneous Section | Entered Miscellaneous Section from Store Entrance | |    
+| 03 | Wrong Direction | "go south" from Miscellaneous Section | Go where? message | Error message Displayed | No Exit exists for this instriction |    
 | 04 | Enter Staff Area | "go north" from Aisle 6 | Enter Staff Area  & Game Ends |  | |    
 | 05 | Incomplete Finish | "finish" with insufficient Items/Low Score | Game Over message |  | |    
 | 06 | View Score | "score" | Prints the Player's score and Item Percentage |  | |
