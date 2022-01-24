@@ -54,6 +54,23 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 04 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 05 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
+| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
+| 10 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 11 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | | 
+| 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 14 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |     
+| 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 17 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 19 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 20 | West from Valley | "Go West" from valley | No exit message |  | |                  
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
