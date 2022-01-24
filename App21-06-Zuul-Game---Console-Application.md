@@ -51,9 +51,9 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | North from Outside | "go north" from Outside | Enter Store Entrance |  | |    
+| 02 | East from Store Entrance | "go east" from Store Entrance | Enter Miscellaneous Section |  | |    
+| 03 | Wrong Direction | "go south" from Miscellaneous Section | Go where? message |  | |    
 | 04 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 05 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
