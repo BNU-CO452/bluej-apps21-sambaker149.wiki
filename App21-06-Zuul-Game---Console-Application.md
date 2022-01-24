@@ -64,13 +64,13 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 11 | Take Item again | "take keyboard" after being picked up | Take what? Message | Error Message displayed | Item already picked up |    
 | 12 | Finish when Complete | "finish" | Prints Game Won message | Game Won Message printed | | 
 | 13 | East from Aisle 6 | "go east" from Aisle 6 | Enter Aisle 7 | Entered Aisle 7 from Aisle 6 | |    
-| 14 | Wrong Direction | "go south" from Aisle 1 | No exit message | Error Message displayed | No exit assigned to south of Aisle 1 |    
-| 15 | Wrong Direction | "go outside" from valley | Go where? message | Error Message displayed | No exit named outside exists |     
-| 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 17 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 19 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 20 | West from Valley | "Go West" from valley | No exit message |  | |                  
+| 14 | Wrong Direction | "go south" from Aisle 1 | No exit Message | Error Message displayed | No exit assigned to south of Aisle 1 |    
+| 15 | Wrong Direction | "go outside" from Store Entrance | Go where? message | Error Message displayed | No exit named outside exists |     
+| 16 | Pick up Item | "take cpu" from Aisle 1 | cpu Item removed from Aisle 1 | cpu Item removed from Aisle 1 and added to Player | |    
+| 17 | South from Aisle 2 | "go south" from Aisle 2 | Enter Components Section | Entered Components Section from Aisle 2 | |    
+| 18 | Wrong Direction | "go north" from Aisle 5 | No exit Message | Error Message displayed | No exit assigned to north of Aisle 5 |  
+| 19 | West from Accessories Section | "go west" from Accessories Section | Enter Aisle 4 | Entered Aisle 4 from Accessories Section | |    
+| 20 | Restart Game | "restart" | Game resets and restarts | New instance of Game started | |                  
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
