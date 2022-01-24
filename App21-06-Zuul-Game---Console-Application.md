@@ -54,9 +54,9 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 01 | North from Outside | "go north" from Outside | Enter Store Entrance |  | |    
 | 02 | East from Store Entrance | "go east" from Store Entrance | Enter Miscellaneous Section |  | |    
 | 03 | Wrong Direction | "go south" from Miscellaneous Section | Go where? message |  | |    
-| 04 | Staff Area | "go north" from Aisle 6 | Enter Staff Area  & Game Ends |  | |    
+| 04 | Enter Staff Area | "go north" from Aisle 6 | Enter Staff Area  & Game Ends |  | |    
 | 05 | Incomplete Finish | "finish" with insufficient Items/Low Score | Game Over message |  | |    
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
+| 06 | View Score | "score" | Prints the Player's score and Item Percentage |  | |
 | 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 08 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
