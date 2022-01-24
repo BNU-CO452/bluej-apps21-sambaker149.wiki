@@ -53,12 +53,12 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 |:---:|-----|------|------|------|------|    
 | 01 | North from Outside | "go north" from Outside | Enter Store Entrance | Entered Store Entrance from Outside | |    
 | 02 | East from Store Entrance | "go east" from Store Entrance | Enter Miscellaneous Section | Entered Miscellaneous Section from Store Entrance | |    
-| 03 | Wrong Direction | "go south" from Miscellaneous Section | Go where? message | Error Message d-isplayed | No Exit exists for this instruction |    
+| 03 | Wrong Direction | "go south" from Miscellaneous Section | Go where? Message | Error Message displayed | No Exit exists for this instruction |    
 | 04 | Enter Staff Area | "go north" from Aisle 6 | Enter Staff Area  & Game Ends | Entered Staff Area but Game not fully ended | Still displays an exits list, albeit blank |    
-| 05 | Incomplete Finish | "finish" with insufficient Items/Low Score | Game Over message | Game Over message displayed | |    
+| 05 | Incomplete Finish | "finish" with insufficient Items/Low Score | Game Over Message | Game Over message displayed | |    
 | 06 | View Score | "score" | Prints the Player's score and Item Percentage | The Player's Score and Item Percentage is printed | |
-| 07 | Pick Up Nonexistent Item | "take usb-stick" | Take what? message | Error Message displayed | |    
-| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 07 | Pick Up Nonexistent Item | "take usb-stick" | Take what? Message | Error Message displayed | |    
+| 08 | Pick up Item in wrong location | "take hdmi-cable" in Aisle 1 | Take what? Message | Error Message displayed | hdmi-cable Item located elsewhere in the Map |    
 | 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
 | 10 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 11 | West from Valley | "Go West" from valley | No exit message |  | |    
