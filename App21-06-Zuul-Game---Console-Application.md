@@ -27,7 +27,6 @@ The game prototype includes the following features:-
 ## Software Design (20 Marks)
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
 
 ![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/Use%20Case.jpg)  
 
@@ -80,7 +79,7 @@ The game prototype includes the following features:-
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo9.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 5 issues and a total of 10 issues*
+[See Issues]()
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
