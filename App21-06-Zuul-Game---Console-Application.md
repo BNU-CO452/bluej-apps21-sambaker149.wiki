@@ -35,7 +35,6 @@ The game prototype includes the following features:-
 ![Basic Design](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/ClassDiagram.jpg)
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | North from Outside | "go north" from Outside | Enter Store Entrance | Entered Store Entrance from Outside | |    
@@ -79,7 +78,7 @@ The game prototype includes the following features:-
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo9.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-[See Issues]()
+[See Issues](https://github.com/BNU-CO452/bluej-apps21-sambaker149/issues?q=is%3Aissue+is%3Aclosed)
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
