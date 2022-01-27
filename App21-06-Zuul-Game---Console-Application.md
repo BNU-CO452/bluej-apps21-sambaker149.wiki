@@ -67,9 +67,6 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 20 | Restart Game | "restart" | Game resets and restarts | New instance of Game started | |                  
 ## Game Walkthroughs (Testing 40% of total)
 
-*To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
-These walkthroughs should include*
-
 1. Going into each of the rooms
 2. Winning the game
 3. Loosing the game
