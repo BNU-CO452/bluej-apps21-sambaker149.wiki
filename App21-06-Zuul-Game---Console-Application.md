@@ -32,14 +32,8 @@ The game prototype includes the following features:-
 ![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/Use%20Case.jpg)  
 
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
 
-The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
-Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
-
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
-
-*The student should include a more detailed Class Diagram *
+![Basic Design](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/ClassDiagram.jpg)
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
