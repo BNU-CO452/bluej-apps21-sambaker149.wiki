@@ -1,5 +1,4 @@
 # App21-06: Zuul Game - Console Application
-*[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
 
@@ -84,7 +83,15 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo1.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo2.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo3.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo4.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo5.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo6.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo7.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo8.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/demo9.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
