@@ -81,4 +81,8 @@ The game prototype includes the following features:-
 [See Issues](https://github.com/BNU-CO452/bluej-apps21-sambaker149/issues?q=is%3Aissue+is%3Aclosed)
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Addition of 2D graphics
+2. Add command to display a list of products that the player has picked up
+3. Display a list of items still available to be picked up by the player
+4. Addition of a currency aspect as another status variable in the player
+5. More functionality/usage of items
