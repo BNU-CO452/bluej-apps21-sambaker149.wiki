@@ -13,14 +13,13 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Play the Game](https://grack.com/demos/adventure/)
 
 ## User Requirements (10 Marks)
-*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
 The game prototype includes the following features:-
 1. Player object with status including 2 attributes for percentage of items picked up and a score.
 2. A total of 8 items that the player can pick up and use
 3. A Map object that contains a set of at least 8 interconnected locations
 4. A set of 7 recognised commands 
-5. A clear single objective with a way of winning the game, gaining a sufficient score and item percentage from picking up items, and losing the game, insufficient score/trap locations
+5. A clear single objective with a way of winning the game, gaining a sufficient score and item percentage from picking up items, and losing the game, insufficient score/entering trap locations
 
 ## Zuul Locations (10 Marks)
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-sambaker149/blob/master/app216-zuul/Map.jpg)
