@@ -17,7 +17,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 The game prototype includes the following features:-
 1. Player object with status including 2 attributes for percentage of items picked up and a score.
 2. A total of 8 items that the player can pick up and use
-3. A Map object that contains a set of at least 8 interconnected locations
+3. A Map object that contains a set of 16 interconnected locations
 4. A set of 7 recognised commands 
 5. A clear single objective with a way of winning the game, gaining a sufficient score and item percentage from picking up items, and losing the game, insufficient score/entering trap locations
 
